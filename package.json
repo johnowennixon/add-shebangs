@@ -37,6 +37,6 @@
     "@johnowennixon/okay": "3.2.0",
     "@types/node": "26.6.11",
     "rimraf": "6.1.4",
-    "typescript": "5.9.3"
+    "typescript": "7.0.2"
   }
 }
