@@ -16,7 +16,7 @@
     "url": "https://github.com/johnowennixon/add-shebangs.git"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=22"
   },
   "type": "module",
   "bin": {
