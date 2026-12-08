@@ -29,13 +29,12 @@
   },
   "dependencies": {
     "argparse": "3.0.4",
-    "glob": "11.1.0"
+    "glob": "15.0.2"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.10",
     "@johnowennixon/chmodx": "2.1.0",
     "@johnowennixon/okay": "3.2.0",
-    "@types/glob": "8.1.0",
     "@types/node": "26.6.11",
     "rimraf": "6.1.4",
     "typescript": "5.9.3"
