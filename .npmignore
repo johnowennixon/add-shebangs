@@ -1,4 +1,5 @@
 .editorconfig
+.ncurc.json
 .node-version
 .nvmrc
 biome.json
